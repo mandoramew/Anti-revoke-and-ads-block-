@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>DNSSettings</key>
+			<dict>
+				<key>DNSProtocol</key>
+				<string>HTTPS</string>
+				<key>ServerAddresses</key>
+				<array>
+					<string>1.1.1.1</string>
+					<string>94.140.14.14</string>
+					<string>94.140.15.15</string>
+					<string>103.151.56.2</string>
+					<string>103.151.57.2</string>
+				</array>
+				<key>ServerURL</key>
+				<string>https://yvsqf1uwl2.cloudflare-gateway.com/dns-query</string>
+			</dict>
+			<key>PayloadDisplayName</key>
+			<string>Khoindvn DoH (Unified)</string>
+			<key>PayloadIdentifier</key>
+			<string>com.unified.khoindvn.dns</string>
+			<key>PayloadType</key>
+			<string>com.apple.dnsSettings.managed</string>
+			<key>PayloadUUID</key>
+			<string>e07e85c1-0a29-477d-932f-aa22527cb0a6</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>Anti‑Revoke (PAC)</string>
+			<key>PayloadIdentifier</key>
+			<string>com.unified.antirevoke.proxy</string>
+			<key>PayloadType</key>
+			<string>com.apple.proxy.http.global</string>
+			<key>PayloadUUID</key>
+			<string>dc48d80c-4265-456e-ba77-e4ad87fd25d1</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>ProxyAutoConfigURLString</key>
+			<string>https://YOUR-HOST/khoindvn-antirevoke.pac</string>
+			<key>ProxyPACFallbackAllowed</key>
+			<true/>
+			<key>ProxyType</key>
+			<string>Auto</string>
+		</dict>
+	</array>
+	<key>PayloadDisplayName</key>
+	<string>Unified: Khoindvn DoH + Anti‑Revoke PAC</string>
+	<key>PayloadIdentifier</key>
+	<string>com.unified.khoindvn.antirevoke.profile</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>8fd8c8fc-7d99-49d0-91e9-9a2dffbb7a1f</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
